@@ -196,7 +196,7 @@ export default function Home({ view = SIGNED_OUT_START }: { view?: LandingView }
         </p>
 
         {session.kind === "signedIn" ? (
-          <div className="mt-10 hidden justify-center md:flex">
+          <div className="mt-10 flex justify-center">
             {invite === "full" ? null : (
               <JoinInterview
                 consentRequired={!session.consentedThisVisit}
@@ -209,7 +209,7 @@ export default function Home({ view = SIGNED_OUT_START }: { view?: LandingView }
             {copy.joinLink.unknown}
           </p>
         ) : (
-          <div className="mt-10 hidden justify-center md:flex">
+          <div className="mt-10 flex justify-center">
             <JoinInterview
               label={copy.start.tryAsGuest}
               guest
@@ -218,16 +218,12 @@ export default function Home({ view = SIGNED_OUT_START }: { view?: LandingView }
           </div>
         )}
         {session.kind !== "signedIn" && invite !== "unknown" ? (
-          <p className="mt-3 hidden text-[12.5px] text-wolf md:block">
+          <p className="mt-3 text-[12.5px] text-wolf">
             {copy.start.guestCaption}
           </p>
         ) : null}
         <p className="mx-auto mt-5 max-w-[52ch] text-sm leading-relaxed text-wolf">
           {copy.start.practiceOnly}
-        </p>
-
-        <p className="mt-6 w-full rounded-lg border border-eel/10 bg-white/70 px-4 py-3 text-sm text-eel/80 md:hidden">
-          {copy.start.computerOnly}
         </p>
       </main>
 

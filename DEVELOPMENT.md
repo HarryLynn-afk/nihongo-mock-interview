@@ -43,7 +43,7 @@ npm run build     # also runs scripts/check-env.mjs
 npm run lint
 ```
 
-Desktop browser only. Phone visitors see “Open on a computer.”
+Phone and desktop browsers can join the interview.
 
 - Practice: http://localhost:3000 (**Try a short practice** → device check → 15s lobby popup → `/call?guest=1`)
 - Participant login: http://localhost:3000 (Login → allowlisted Google email → same landing with **Join interview**)

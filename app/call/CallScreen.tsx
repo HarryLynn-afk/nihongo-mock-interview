@@ -322,7 +322,7 @@ export function CallScreen({
       data-testid="call-screen"
       className={
         classroomLocked
-          ? "flex h-dvh flex-col overflow-hidden bg-[radial-gradient(circle_at_10%_55%,rgba(255,255,255,0.7),transparent_45%),linear-gradient(180deg,#e8f8d4_0%,#f4fbef_55%,#ffffff_100%)] p-3 text-eel md:p-4"
+          ? "flex min-h-dvh flex-col md:h-dvh md:overflow-hidden bg-[radial-gradient(circle_at_10%_55%,rgba(255,255,255,0.7),transparent_45%),linear-gradient(180deg,#e8f8d4_0%,#f4fbef_55%,#ffffff_100%)] p-3 text-eel md:p-4"
           : "min-h-screen overflow-y-auto bg-[radial-gradient(circle_at_10%_55%,rgba(255,255,255,0.7),transparent_45%),linear-gradient(180deg,#e8f8d4_0%,#f4fbef_55%,#ffffff_100%)] p-4 text-eel md:p-6"
       }
     >
@@ -561,7 +561,7 @@ export function CallScreen({
           ) : null}
           <div className="flex flex-col items-center gap-3">
             <div className="flex items-center justify-center gap-3">
-              <div className="flex min-w-[5.5rem] items-center justify-end">
+              <div className="flex md:min-w-[5.5rem] items-center justify-end">
                 {canAnswerAgain ? (
                   <button
                     type="button"
@@ -599,7 +599,7 @@ export function CallScreen({
                   onClick={handleToggleSpeakPause}
                 />
               ) : null}
-              <div className="min-w-[5.5rem]" aria-hidden="true" />
+              <div className="hidden md:block md:min-w-[5.5rem]" aria-hidden="true" />
             </div>
             {studentTurn === "speak" ? (
               <button

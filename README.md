@@ -2,7 +2,7 @@
 
 NihonGo helps students preparing for Japanese language-school admission interviews rehearse spoken answers and review AI-generated coaching. Learners hear questions from Tanaka-sensei, answer in Japanese, and receive feedback with transcript evidence and example rewrites. English and Burmese helper text supports the practice flow.
 
-**In development — deployed preview.** [Open NihonGo](https://nihongointerview.netlify.app) on a desktop browser. Full production-flow verification and research evaluation remain pending.
+**In development — deployed preview.** [Open NihonGo](https://nihongointerview.netlify.app) in your browser. Full production-flow verification and research evaluation remain pending.
 
 ## Short walkthrough
 
@@ -69,7 +69,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Guest practice does not require Supabase. A supported desktop browser and microphone are required for voice answers. Keep `.env.local` private.
+Guest practice does not require Supabase. A supported browser and microphone are required for voice answers. Keep `.env.local` private.
 
 ```bash
 npm test

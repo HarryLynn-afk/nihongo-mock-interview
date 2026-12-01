@@ -200,18 +200,11 @@ describe("Home (start screen)", () => {
     expect(pushMock).not.toHaveBeenCalled();
   });
 
-  it("gates Join behind a desktop viewport and shows the open-on-a-computer message on narrow viewports, via a CSS breakpoint pair", () => {
+  it("shows the guest practice button at every viewport width", () => {
     render(<Home />);
 
     const joinButton = screen.getByRole("button", { name: "Try a short practice" });
-    const joinContainer = joinButton.parentElement;
-    const desktopOnlyMessage = screen.getByText(
-      "Open on a computer to join the interview.",
-    );
-
-    expect(joinContainer).toHaveClass("hidden", "md:flex");
-    expect(desktopOnlyMessage).toHaveClass("md:hidden");
-    expect(desktopOnlyMessage).not.toHaveClass("hidden");
+    expect(joinButton.closest(".hidden")).toBeNull();
   });
 
   it("switches start-screen copy to Burmese when MM is selected", async () => {

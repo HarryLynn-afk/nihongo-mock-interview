@@ -271,8 +271,8 @@ describe("Call screen", () => {
     render(<CallScreen homeHref="/" />);
 
     expect(screen.getByTestId("call-screen")).toHaveClass(
-      "h-dvh",
-      "overflow-hidden",
+      "md:h-dvh",
+      "md:overflow-hidden",
     );
     expect(screen.getByTestId("call-stage")).toHaveClass("flex-1", "min-h-0");
     expect(screen.getByTestId("sensei-tile")).toHaveClass("absolute", "inset-0");

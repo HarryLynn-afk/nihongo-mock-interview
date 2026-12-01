@@ -10,7 +10,6 @@ const en = {
       "Practice and coaching only—not an admission, visa, or COE assessment.",
     participantLogin: "Participant login",
     guestCaption: "Three questions. Guest practice isn't saved.",
-    computerOnly: "Open on a computer to join the interview.",
     howItWorks: {
       title: "How it works",
       steps: {
@@ -261,7 +260,6 @@ const my: UiCopy = {
       "လေ့ကျင့်မှုနှင့် coaching အတွက်သာဖြစ်သည် — ဝင်ခွင့်၊ ဗီဇာ သို့မဟုတ် COE ဆုံးဖြတ်ချက် မဟုတ်ပါ။",
     participantLogin: "ပါဝင်သူ ဝင်ရောက်ရန်",
     guestCaption: "မေးခွန်း ၃ ခု။ ဧည့်သည် လေ့ကျင့်မှုကို သိမ်းမထားပါ။",
-    computerOnly: "အင်တာဗျူးတက်ရန် ကွန်ပျူတာပေါ်တွင် ဖွင့်ပါ။",
     howItWorks: {
       title: "အလုပ်လုပ်ပုံ",
       steps: {
